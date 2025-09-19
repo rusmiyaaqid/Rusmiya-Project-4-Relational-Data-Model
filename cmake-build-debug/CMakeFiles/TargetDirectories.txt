@@ -1,0 +1,3 @@
+/Users/rusmiyaaqid/CLionProjects/Rusmiya-Project-4-Relational-Data-Model/cmake-build-debug/CMakeFiles/Rusmiya_Project_4_Relational_Data_Model.dir
+/Users/rusmiyaaqid/CLionProjects/Rusmiya-Project-4-Relational-Data-Model/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/rusmiyaaqid/CLionProjects/Rusmiya-Project-4-Relational-Data-Model/cmake-build-debug/CMakeFiles/rebuild_cache.dir
